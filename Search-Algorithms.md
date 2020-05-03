@@ -1,6 +1,4 @@
 
-## Search Algorithms
-
 ### Linear
 ![alt text][linear-image]
 
