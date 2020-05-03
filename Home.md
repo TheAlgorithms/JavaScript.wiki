@@ -4,5 +4,5 @@
 
 ### Index - 
 
-1. [Sort Algorithms](Sort Algorithms)
+1. [Sort Algorithms](https://github.com/TheAlgorithms/Javascript/wiki/Sort-Algorithms)
 2. 
