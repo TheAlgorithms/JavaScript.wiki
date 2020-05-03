@@ -1,5 +1,3 @@
-## Sorting Algorithms
-
 
 ### Bubble
 ![alt text][bubble-image]
