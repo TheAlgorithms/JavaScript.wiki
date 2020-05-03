@@ -6,4 +6,4 @@
 
 1. [Sort Algorithms](https://github.com/TheAlgorithms/Javascript/wiki/Sort-Algorithms)
 2. [Search Algorithms](https://github.com/TheAlgorithms/Javascript/wiki/Search-Algorithms)
-3. 
+3. [Ciphers](https://github.com/TheAlgorithms/Javascript/wiki/Ciphers)
