@@ -2,6 +2,11 @@
 
 ### All algorithms implemented in Javascript (for educational purposes only)
 
+## List of Algorithms
+
+See our [directory](DIRECTORY.md).
+
+
 ### Index - 
 
 1. [Sort Algorithms](https://github.com/TheAlgorithms/Javascript/wiki/Sort-Algorithms)
