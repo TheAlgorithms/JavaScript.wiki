@@ -5,4 +5,5 @@
 ### Index - 
 
 1. [Sort Algorithms](https://github.com/TheAlgorithms/Javascript/wiki/Sort-Algorithms)
-2. 
+2. [Search Algorithms](https://github.com/TheAlgorithms/Javascript/wiki/Search-Algorithms)
+3. 
