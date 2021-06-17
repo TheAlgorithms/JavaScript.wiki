@@ -4,7 +4,7 @@
 
 ## List of Algorithms
 
-See our [directory](DIRECTORY.md).
+See our [directory](https://github.com/TheAlgorithms/Javascript/blob/master/DIRECTORY.md).
 
 
 ### Index - 
